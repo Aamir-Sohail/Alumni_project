@@ -30,9 +30,9 @@
     "jquery"
   ],
   "scripts": {
-    "start": "",
+    "start": "node init && ",
     "test": "./node_modules/.bin/karma start --single-run --browsers PhantomJS",
-    "build": "gulp",
+    "build": "node init && gulp",
     "clean": "gulp clean",
     "lint": "gulp lint"
   },
@@ -66,4 +66,3 @@
     "karma-spec-reporter": "0.0.31"
   }
 }
-
